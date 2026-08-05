@@ -1,0 +1,15 @@
+*TRACKER*
+*tracker*.txt
+*tracker*.json
+CV_REPOSITORY_DATABASE.md
+config.yaml
+.env
+.env.local
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.bak
+*.bak.*
